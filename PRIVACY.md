@@ -18,4 +18,4 @@ To operate AI chat, image generation, and server protection (Anti-Nuke / Anti-Ra
 - Server configuration data is automatically deleted when the Bot is removed from a server, or upon manual request via our Support Server.
 
 ## 4. Contact & Support (Liên hệ)
-If you have any questions about this Privacy Policy or wish to request data deletion, please contact us via our official website: https://onrender.com
+If you have any questions about this Privacy Policy or wish to request data deletion, please contact us via our official website: https://my-cosmic-bot.onrender.com/
